@@ -9,3 +9,6 @@ dist-ssr
 .cache
 server/dist
 public/dist
+apps/api/env/
+
+/**/__pycache__/
